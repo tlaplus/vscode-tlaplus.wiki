@@ -1,0 +1,5 @@
+* [Home](https://github.com/alygin/vscode-tlaplus/wiki)
+* [How to Install](https://github.com/alygin/vscode-tlaplus/wiki/How-to-Install)
+  * [Installing Java](https://github.com/alygin/vscode-tlaplus/wiki/Installing-Java)
+* [Getting Started](https://github.com/alygin/vscode-tlaplus/wiki/Getting-Started)
+* [Troubleshooting](https://github.com/alygin/vscode-tlaplus/wiki/Troubleshooting)

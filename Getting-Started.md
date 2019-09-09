@@ -41,3 +41,5 @@ We now have a simple specification that we can check by running the command `TLA
 One of the artefacts that the TLC command cerates when running on a `.tla` file with a PlusCal algorithm is a `.cfg` file that contains the model parameters. If you don't use PlusCal in your specification, the model configuration file will not be created automatically, but the extension will warn you about its absence and propose you to create it from a simple template.
 
 You can find the full output of the TLC tool in a `.out` file that will be created near your specification. Should you need to visualize an output from a previous model checking, use the command `TLA+: Visualize TLC output` on a `.out` file.
+
+Should you have any problems while checking the TLA<sup>+</sup> module or running TLC, please, refer to the [Troubleshooting](https://github.com/alygin/vscode-tlaplus/wiki/Troubleshooting) page, it might provide a solution.

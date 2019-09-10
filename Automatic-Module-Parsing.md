@@ -2,9 +2,8 @@ The extension provides the command `TLA+: Parse module` for both translating a P
 
 Luckily, there's a simple way to do that:
 
-1. Open the [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette) and execute the command `Preferences: Open Settings (JSON)`.
-2. Find the group of the `tlaplus` language settings (a property with the `[tlaplus]` name). If there's no such group, create it.
-3. Set the `source` property of the `editor.codeActionsOnSave` setting to `true`. The final result should look like this:
+1. Open the [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette) and execute the command `Preferences: Configure Language Specific Settings...` &rarr; `TLA+`.
+2. Set the `source` property of the `editor.codeActionsOnSave` setting to `true`. The final result should look like this:
 
 ```json
     "[tlaplus]": {

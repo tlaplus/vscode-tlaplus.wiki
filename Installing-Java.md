@@ -16,11 +16,11 @@ BTW, the extension performs this check for you from time to time and shows the m
 
 ## Install JVM
 
-If there's no JVM on your computer, you can download and install one of the distributives. The most popular of them are the following:
+If there's no JVM on your computer, you can download and install one of the distributions. The most popular among them are:
 
 * [AdoptOpenJDK](https://adoptopenjdk.net/) &mdash; the TLA<sup>+</sup> Toolbox uses this one.
 * [GraalVM](https://www.graalvm.org/downloads/) &mdash; a JVM with a brand-new compiler, works faster in most cases.
-* [Amazon Corretto](https://docs.aws.amazon.com/corretto/latest/corretto-11-ug/downloads-list.html) &mdash; the JVM distributive from Amazon.
+* [Amazon Corretto](https://docs.aws.amazon.com/corretto/latest/corretto-11-ug/downloads-list.html) &mdash; the JVM distribution from Amazon.
 
 ## Configure the Extension
 

@@ -16,7 +16,7 @@ BTW, the extension performs this check for you from time to time and shows the m
 
 ## Install JVM
 
-If there's no JVM on your computer, you can download and install one of the distributives. The most popular are the following:
+If there's no JVM on your computer, you can download and install one of the distributives. The most popular of them are the following:
 
 * [AdoptOpenJDK](https://adoptopenjdk.net/) &mdash; the TLA<sup>+</sup> Toolbox uses this one.
 * [GraalVM](https://www.graalvm.org/downloads/) &mdash; a JVM with a brand-new compiler, works faster in most cases.

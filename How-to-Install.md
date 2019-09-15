@@ -6,4 +6,4 @@ Since the "TLA<sup>+</sup> for Visual Studio Code" is an extension for Visual St
 
 That's it, you're ready to [write and check your first specification](/alygin/vscode-tlaplus/wiki/Getting-Started)!
 
-If you're new to Visual Studio Code, its [documentation](https://code.visualstudio.com/docs) is a good way to start.
+If you're new to Visual Studio Code, its [documentation](https://code.visualstudio.com/docs) is a good way to start working with it.

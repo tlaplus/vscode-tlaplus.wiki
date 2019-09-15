@@ -7,4 +7,4 @@ The extension provides the following commands in the [Command Palette](https://c
 - `TLA+: Export module to LaTeX` for generating a .tex and .dvi files from a TLA<sup>+</sup> specification.
 - `TLA+: Export module to PDF` for generating a PDF document from a TLA<sup>+</sup> specification.
 
-You'll probably want to [add keyboard shortcuts](https://github.com/alygin/vscode-tlaplus/wiki/Keyboard-Shortcuts) to some of these commands, or even make them [run automatically](https://github.com/alygin/vscode-tlaplus/wiki/Automatic-Module-Parsing).
+You'll probably want to [add keyboard shortcuts](/alygin/vscode-tlaplus/wiki/Keyboard-Shortcuts) to some of these commands, or even make them [run automatically](/alygin/vscode-tlaplus/wiki/Automatic-Module-Parsing).

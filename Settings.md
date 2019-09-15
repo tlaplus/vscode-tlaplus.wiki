@@ -15,6 +15,6 @@ These settings are available in the Extensions &rarr; TLA+ section of the [Setti
 
 These settings and configuration tricks are not provided by the extension itsel, but leverage the general VS Code platform capabilibies:
 
-* [Keyboard Shortcuts](https://github.com/alygin/vscode-tlaplus/wiki/Keyboard-Shortcuts)
-* [Automatic Module Parsing](https://github.com/alygin/vscode-tlaplus/wiki/Automatic-Module-Parsing)
-* [Formatting Preferences](https://github.com/alygin/vscode-tlaplus/wiki/Formatting-Preferences)
+* [Keyboard Shortcuts](/alygin/vscode-tlaplus/wiki/Keyboard-Shortcuts)
+* [Automatic Module Parsing](/alygin/vscode-tlaplus/wiki/Automatic-Module-Parsing)
+* [Formatting Preferences](/alygin/vscode-tlaplus/wiki/Formatting-Preferences)

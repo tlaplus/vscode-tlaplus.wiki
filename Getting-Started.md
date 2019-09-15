@@ -42,4 +42,4 @@ One of the artefacts that the TLC command cerates when running on a `.tla` file 
 
 You can find the full output of the TLC tool in a `.out` file that will be created near your specification. Should you need to visualize an output from a previous model checking, use the command `TLA+: Visualize TLC output` on a `.out` file.
 
-Should you have any problems while checking the TLA<sup>+</sup> module or running TLC, please, refer to the [Troubleshooting](https://github.com/alygin/vscode-tlaplus/wiki/Troubleshooting) page, it might provide a solution.
+Should you have any problems while checking the TLA<sup>+</sup> module or running TLC, please, refer to the [Troubleshooting](/alygin/vscode-tlaplus/wiki/Troubleshooting) page, it might provide a solution.

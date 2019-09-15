@@ -6,5 +6,5 @@ Here you can find information on the features the extension provides and tips on
 
 * If you want to install the extension, you might find the [How to Install](https://github.com/alygin/vscode-tlaplus/wiki/How-to-Install) section useful.
 * If the extension is already installed, the simplest way to start working with it is described in the [Getting Started](https://github.com/alygin/vscode-tlaplus/wiki/Getting-Started) section.
-* If you want to change how the extension behaves, look into the [Settings](https://github.com/alygin/vscode-tlaplus/wiki/Settings) section.
+* If you want to change how the extension behaves, hava a look at the [Settings](https://github.com/alygin/vscode-tlaplus/wiki/Settings) section.
 * Something doesn't work as you expected? Please, refer to the [Troubleshooting](https://github.com/alygin/vscode-tlaplus/wiki/Troubleshooting) section or [file an issue](https://github.com/alygin/vscode-tlaplus/issues/new) if you can't find a solution.

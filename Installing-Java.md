@@ -12,7 +12,7 @@ The simplest way to check if you already have a JVM installed is to run the foll
 
 If there's a JVM on your computer, and it's properly configured, you'll see the information about its version. Version `1.8` is what we call Java 8 here.
 
-BTW, the extension performs this check for you from time to time and shows the message "Java executable not found. Check the Java Home configuration property." if it cannot find a JVM or if your JVM version is not supported.
+BTW, the extension performs this check for you from time to time and warns you if something goes wrong.
 
 ## Install JVM
 

@@ -1,4 +1,4 @@
-Since the "TLA<sup>+</sup> for Visual Studio Code" is an extension for Visual Studio Code, the installation process is simple as:
+Since the "TLA<sup>+</sup> for Visual Studio Code" is an extension for Visual Studio Code, the installation process is as simple as:
 
 1. [Download](https://code.visualstudio.com/Download) and install Visual Studio Code.
 2. Open it, go to the [Marketplace](https://code.visualstudio.com/docs/editor/extension-gallery) panel, find the "TLA+" extension and click "Install".

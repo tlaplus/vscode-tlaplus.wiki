@@ -6,4 +6,4 @@ To set a shortcut for a command:
 2. Find the command you'd like to have a shortcut to by typing its name. You can type 'TLA+' to see all the TLA<sup>+</sup>-related commands.
 3. Select the command and specify a shortcut for it.
 
-**Tip:** In fact, the command "TLA+: Parse module" is so useful that you might like the idea of [making it run automatically](https://github.com/alygin/vscode-tlaplus/wiki/settings/Automatic-Module-Parsing) when you save a .tla file.
+**Tip:** In fact, the command "TLA+: Parse module" is so useful that you might like the idea of [making it run automatically](https://github.com/alygin/vscode-tlaplus/wiki/Automatic-Module-Parsing) when you save a .tla file.

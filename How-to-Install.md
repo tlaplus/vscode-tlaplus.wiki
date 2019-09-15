@@ -5,3 +5,5 @@ Since the "TLA<sup>+</sup> for Visual Studio Code" is an extension for Visual St
 3. [Install Java](https://github.com/alygin/vscode-tlaplus/wiki/Installing-Java) if it's not present on your computer.
 
 That's it, you're ready to [write and check your first specification](https://github.com/alygin/vscode-tlaplus/wiki/Getting-Started)!
+
+If you're new to Visual Studio Code, its [documentation](https://code.visualstudio.com/docs) is a good way to start.

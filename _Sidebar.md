@@ -3,4 +3,5 @@
   * [Installing Java](https://github.com/alygin/vscode-tlaplus/wiki/Installing-Java)
 * [Getting Started](https://github.com/alygin/vscode-tlaplus/wiki/Getting-Started)
 * [Settings](https://github.com/alygin/vscode-tlaplus/wiki/Settings)
+* [Commands](https://github.com/alygin/vscode-tlaplus/wiki/Commands)
 * [Troubleshooting](https://github.com/alygin/vscode-tlaplus/wiki/Troubleshooting)

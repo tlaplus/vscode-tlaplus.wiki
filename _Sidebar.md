@@ -4,4 +4,5 @@
 * [Getting Started](/alygin/vscode-tlaplus/wiki/Getting-Started)
 * [Settings](/alygin/vscode-tlaplus/wiki/Settings)
 * [Commands](/alygin/vscode-tlaplus/wiki/Commands)
+* [Caveats](/alygin/vscode-tlaplus/wiki/Caveats)
 * [Troubleshooting](/alygin/vscode-tlaplus/wiki/Troubleshooting)

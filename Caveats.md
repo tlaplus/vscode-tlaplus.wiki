@@ -48,6 +48,6 @@ end algorithm; *)
 
 [Related issue](https://github.com/alygin/vscode-tlaplus/issues/104).
 
-## Poor C-syntax support
+## Poor PlusCal C-syntax support
 
 At the moment, some extension features don't work well with PlusCal algorithms that use C-syntax. Primarily, those are features that relate to syntax highlighting and everything that relies on symbols symbols detection (outline panel, go to symbol, go to declaration etc.)

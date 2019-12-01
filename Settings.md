@@ -9,7 +9,7 @@ These settings are available in the Extensions &rarr; TLA+ section of the [Setti
 - `PlusCal: Options` allows to provide additional options to the PlusCal transpiler.
 - `TLC Model Checker: Create Out Files` defines if TLC model checker output should be sent to a .out file.
 - `TLC Model Checker: Options` allows to provide additional options to the TLC model checker. This setting supports variables `${specName}` and `${modelName}` that are automatically substituted to the .tla and .cfg file names (without extensions) respectively.
-- `TLC Model Checker: Statistics Sharing` allows to opt-in / opt-out sharing of TLC usage statistics. [More details](/alygin/vscode-tlaplus/wiki/TLC-Statistics-Sharing).
+- `TLC Model Checker: Statistics Sharing` allows to opt-in / opt-out sharing of TLC usage statistics. [More details](https://github.com/tlaplus/tlaplus/blob/master/tlatools/src/util/ExecutionStatisticsCollector.md).
 - `PDF: Convert Command` specifies what command should be used to generate PDF documents from .tla files.
 
 ## Other Useful Settings

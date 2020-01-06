@@ -1,4 +1,4 @@
-The extension provides the command `TLA+: Parse module` for both translating a PlusCal algorithm to TLA<sup>+</sup> code and parsing a TLA<sup>+</sup> module. This command is so important in the specification writing process that you might want it to be executed every time you save a .tla file to get quicker response.
+The extension provides the `TLA+: Parse module` command for both translating a PlusCal algorithm to TLA<sup>+</sup> code and parsing the resulting TLA<sup>+</sup> module. This command is so important in the specification writing process that you might want it to be executed every time you save a .tla file to get quicker response.
 
 There's a simple way to do that:
 

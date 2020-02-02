@@ -16,13 +16,13 @@ Some useful information, related to class path:
 
 The examples below use colon (`:`) to separate paths, which is the Unix-way of doing it. On Windows, use semicolon (`;`) for that purpose.
 
-### Additional Dependencies
+### Addin Dependencies
 
 If you provide a `-cp` or `-classpath` option that doesn't explicitly contain a path to the `tal2tools.jar` library, the exstension will combine your class path with the default one.
 
 For instance, if you want to include the Community Modules library in the class path, just add the `-cp /somewhere/CommunityModules.jar` option, and the extension will run JVM with the following line: `-cp /path/to/tla2tools.jar:/somewhere/CommunityModules.jar`.
 
-### Non-Default TLA<sup>+</sup> Tools Library
+### Using Non-Default TLA<sup>+</sup> Tools Library
 
 If you want to use a non-default `tla2tools.jar` library version, you can put the path to this library to your `-cp` option, and the extension will not use the default one.
 

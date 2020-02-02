@@ -18,7 +18,7 @@ The examples below use colon (`:`) to separate paths, which is the Unix-way of d
 
 ### Adding Dependencies
 
-If you provide a `-cp` or `-classpath` option that doesn't explicitly contain a path to the `tal2tools.jar` library, the exstension will combine your class path with the default one.
+If you provide a `-cp` or `-classpath` option that doesn't explicitly contain a path to the `tal2tools.jar` library, the exstension will add the default class path to the end of the option value.
 
 For instance, if you want to include the Community Modules library in the class path, just add the `-cp /somewhere/CommunityModules.jar` option, and the extension will run JVM with the following line: `-cp /somewhere/CommunityModules.jar:/path/to/tla2tools.jar`.
 

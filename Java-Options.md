@@ -16,7 +16,7 @@ Some useful information, related to class path:
 
 The examples below use colon (`:`) to separate paths, which is the Unix-way of doing it. On Windows, use semicolon (`;`) for that purpose.
 
-### Addin Dependencies
+### Adding Dependencies
 
 If you provide a `-cp` or `-classpath` option that doesn't explicitly contain a path to the `tal2tools.jar` library, the exstension will combine your class path with the default one.
 

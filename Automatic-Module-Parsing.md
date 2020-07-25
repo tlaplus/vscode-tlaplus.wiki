@@ -13,4 +13,4 @@ There's a simple way to do that:
     }
 ```
 
-That's it. From now on, every time you save a .tla file the extension will automatically run the `TLA+: Parse module` on it and report errors if there's any.
+That's it. From now on, every time you save a .tla file the extension will automatically run the `TLA+: Parse module` on it and report errors if there any.

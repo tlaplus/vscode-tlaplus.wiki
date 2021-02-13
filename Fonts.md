@@ -4,7 +4,7 @@ There're two levels of visualization improvements:
 
 ## Ligatures
 
-Lots of fonts, especially designed for developers, have many ligatures that match TLA<sup>+</sup> sequences: [Fira Code](https://github.com/tonsky/FiraCode), [Monoid](https://larsenwork.com/monoid/), [Hasklig](https://github.com/i-tu/Hasklig/), [JetBrains Mono](https://www.jetbrains.com/lp/mono/), [PragmataPro](https://fsd.it/shop/fonts/pragmatapro/) and others.
+Lots of fonts, especially designed for developers, have many ligatures that match TLA<sup>+</sup> sequences: [Fira Code](https://github.com/tonsky/FiraCode), [Monoid](https://larsenwork.com/monoid/), [Hasklig](https://github.com/i-tu/Hasklig/), [JetBrains Mono](https://www.jetbrains.com/lp/mono/), [PragmataPro](https://fsd.it/shop/fonts/pragmatapro/) to name a few.
 
 Switch to one of such fonts, turn ligatures on (provide the `"editor.fontLigatures": true` VS Code setting), and you'll get many fancy symbols in your specs:
 

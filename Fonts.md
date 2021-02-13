@@ -6,10 +6,14 @@ There're two levels of visualization improvements:
 
 Lots of fonts, especially designed for developers, have many ligatures that match TLA<sup>+</sup> sequences: [Fira Code](https://github.com/tonsky/FiraCode), [Monoid](https://larsenwork.com/monoid/), [Hasklig](https://github.com/i-tu/Hasklig/), [JetBrains Mono](https://www.jetbrains.com/lp/mono/), [PragmataPro](https://fsd.it/shop/fonts/pragmatapro/) and others.
 
-Switch to one of such fonts, turn ligatures on (provide the `"editor.fontLigatures": true` VS Code setting), and you'll get many fancy symbols in your specs.
+Switch to one of such fonts, turn ligatures on (provide the `"editor.fontLigatures": true` VS Code setting), and you'll get many fancy symbols in your specs:
+
+![Fonts with ligatures](https://github.com/alygin/vscode-tlaplus/blob/master/resources/images/fonts-ligatures.png)
 
 ## Symbol substitutions
 
 If you want go further, you can install the [Conceal extension](https://marketplace.visualstudio.com/items?itemName=BRBoer.vsc-conceal) and configure substitutions to make your specifications look even closer to math texts.
 
-More information about substitutions, including settings examples, can be found in the [corresponding discussion](https://github.com/alygin/vscode-tlaplus/discussions/198).
+More information about substitutions, including settings examples, can be found in the [corresponding discussion](https://github.com/alygin/vscode-tlaplus/discussions/198):
+
+![Fonts with Conceal](https://github.com/alygin/vscode-tlaplus/blob/master/resources/images/fonts-conceal.png)

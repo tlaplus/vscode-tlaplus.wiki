@@ -1,0 +1,15 @@
+TLA<sup>+</sup> heavily uses the language of mathematics, and its syntax contains great deal of character sequences that represent mathematical operators. So why not display them as mathematical operators right in the text editor?
+
+There're two levels of visualization improvements:
+
+## Ligatures
+
+Lots of fonts, especially designed for developers, have many ligatures that match TLA<sup>+</sup> sequences: [Fira Code](https://github.com/tonsky/FiraCode), [Monoid](https://larsenwork.com/monoid/), [Hasklig](https://github.com/i-tu/Hasklig/), [JetBrains Mono](https://www.jetbrains.com/lp/mono/), [PragmataPro](https://fsd.it/shop/fonts/pragmatapro/) and others.
+
+Switch to one of such fonts, turn ligatures on (provide the `"editor.fontLigatures": true` VS Code setting), and you'll get many fancy symbols in your specs.
+
+## Symbol substitutions
+
+If you want go further, you can install the [Conceal extension](https://marketplace.visualstudio.com/items?itemName=BRBoer.vsc-conceal) and configure substitutions to make your specifications look even closer to math texts.
+
+More information about substitutions, including settings examples, can be found in the [corresponding discussion](https://github.com/alygin/vscode-tlaplus/discussions/198).

@@ -12,8 +12,8 @@ Switch to one of such fonts, turn ligatures on (provide the `"editor.fontLigatur
 
 ## Symbol substitutions
 
-If you want go further, you can install the [Conceal extension](https://marketplace.visualstudio.com/items?itemName=BRBoer.vsc-conceal) and configure substitutions to make your specifications look even closer to math texts.
-
-More information about substitutions, including settings examples, can be found in the [corresponding discussion](https://github.com/alygin/vscode-tlaplus/discussions/198):
+If you want go further, you can install the [Conceal extension](https://marketplace.visualstudio.com/items?itemName=BRBoer.vsc-conceal) and configure substitutions to make your specifications look even closer to math texts:
 
 ![Fonts with Conceal](https://github.com/alygin/vscode-tlaplus/blob/master/resources/images/fonts-conceal.png)
+
+More information about substitutions, including settings examples, can be found in the [corresponding discussion](https://github.com/alygin/vscode-tlaplus/discussions/198).

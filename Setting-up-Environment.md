@@ -4,5 +4,5 @@ If you have already [installed](/alygin/vscode-tlaplus/wiki/How-to-Install) the 
 - Configure [automatic module parsing](/alygin/vscode-tlaplus/wiki/Automatic-Module-Parsing)
 - Adjust [formatting options](/alygin/vscode-tlaplus/wiki/Formatting-Preferences) to your liking
 - Improve [visualization of your specifications](/alygin/vscode-tlaplus/wiki/Fonts)
-- Install the [vscode-pdf](https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf) extension to preview specificaion PDFs
+- Install the [vscode-pdf](https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf) extension to preview specification PDFs
 - Learn how to [visualize generated states](/alygin/vscode-tlaplus/wiki/Visualizing-States)

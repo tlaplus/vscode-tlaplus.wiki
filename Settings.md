@@ -14,7 +14,7 @@ These settings are available in the Extensions &rarr; TLA+ section of the [Setti
 
 ## Other Useful Settings
 
-These settings and configuration tricks are not provided by the extension itself, but leverage the general VS Code platform capabilibies:
+These settings and configuration tricks are not provided by the extension itself, but leverage the general VS Code platform capabilities:
 
 * [Keyboard Shortcuts](/alygin/vscode-tlaplus/wiki/Keyboard-Shortcuts)
 * [Automatic Module Parsing](/alygin/vscode-tlaplus/wiki/Automatic-Module-Parsing)

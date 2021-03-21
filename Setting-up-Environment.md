@@ -6,3 +6,4 @@ If you have already [installed](/alygin/vscode-tlaplus/wiki/How-to-Install) the 
 - Improve [visualization of your specifications](/alygin/vscode-tlaplus/wiki/Fonts)
 - Install the [vscode-pdf](https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf) extension to preview specification PDFs
 - Learn how to [visualize generated states](/alygin/vscode-tlaplus/wiki/Visualizing-States)
+- Add support for [boxed comments](/alygin/vscode-tlaplus/wiki/Boxed-Comments)

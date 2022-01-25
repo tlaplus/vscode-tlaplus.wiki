@@ -8,7 +8,7 @@ Use another snippet `pluscal` ("Create PlusCal block (TLA+)") to create an empty
 
 ```tla
 ---- MODULE squares ----
-EXTENDS TLC
+EXTENDS TLC, Integers
 
 (*--algorithm squares
 

@@ -1,3 +1,7 @@
+This page was moved to https://docs.tlapl.us/using:vscode:keyboard_shortcuts
+
+--------
+
 The extension provides various commands, at least some of which you'll probably want to use often enough to have keyboard shortcuts for them. The extension purposefully doesn't provide predefined shortcuts to not meddle with the existing user settings.
 
 To set a shortcut for a command:

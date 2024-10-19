@@ -1,4 +1,4 @@
-This page was moved to https://docs.tlapl.us/using:vscode:start
+This page was moved to https://docs.tlapl.us/using:vscode:getting_started
 
 ----------------------
 

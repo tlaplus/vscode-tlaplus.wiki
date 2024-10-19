@@ -1,3 +1,7 @@
+This page was moved to https://docs.tlapl.us/using:vscode:troubleshooting
+
+----
+
 Here is the list of troubles the user may encounter and recipes for dealing with them.
 
 ### Message: Unsupported Java version: X

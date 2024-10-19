@@ -1,3 +1,7 @@
+This page was moved to: https://docs.tlapl.us/using:vscode:troubleshooting
+
+-----
+
 The extension provides the following commands in the [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette):
 
 - `TLA+: Parse module` for translating PlusCal to TLA<sup>+</sup> and checking syntax of the resulting specification.

@@ -1,3 +1,7 @@
+This page was moved to https://docs.tlapl.us/using:vscode:installing_java
+
+--------------------
+
 ## Why Java?
 
 The extension uses [the official TLA<sup>+</sup> tools](https://github.com/tlaplus/tlaplus) to support such features as PlusCal-to-TLA<sup>+</sup> translation, module parsing, model checking etc. These tools need JVM (Java Virtual Machine) to run, and the extension doesn't come with a JVM onboard. Thus, it requires a JVM to be installed on the user's computer.

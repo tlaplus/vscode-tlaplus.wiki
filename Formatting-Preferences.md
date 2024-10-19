@@ -1,3 +1,7 @@
+This page was moved to https://docs.tlapl.us/using:vscode:formatting_preferences
+
+----
+
 By default, the extension is configured to help you with formatting the code while you're typing. If you want to change any aspect of this behavior, you can do it by editing the `tlaplus` language settings. To do that:
 
 1. Open the [Command Palette](https://code.visualstudio.com/docs/getstarted/userinterface#_command-palette) and execute the command `Preferences: Configure Language Specific Settings...` &rarr; `TLA+`.

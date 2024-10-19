@@ -1,3 +1,7 @@
+This page was moved to https://docs.tlapl.us/using:vscode:start
+
+----------------------
+
 The easiest way to get a simple working model is to create an empty PlusCal algorithm, translate it into a TLA<sup>+</sup> specification and run the TLC tool on it. Here's a step by step instruction:
 
 Create a specification file. Let's name it `squares.tla`.

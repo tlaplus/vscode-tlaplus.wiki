@@ -1,3 +1,7 @@
+This page was moved to https://docs.tlapl.us/using:vscode:java_options
+
+-------
+
 The `Java: Options` setting allows you to provide additional options that will be passed to the Java process when running TLA<sup>+</sup> tools.
 
 At the same time, the extension itself adds a couple of default options when running Java. Thus, it sometimes has to "merge" those default options with ones provided by the user. During this merging, the user settings always take precedence.

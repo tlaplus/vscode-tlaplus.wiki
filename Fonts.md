@@ -1,3 +1,7 @@
+This page was moved to https://docs.tlapl.us/using:vscode:fonts
+
+--------
+
 TLA<sup>+</sup> widely uses the language of mathematics, and its syntax contains great deal of character sequences that represent mathematical symbols. So why not use those symbols directly when displaying specifications in the text editor?
 
 There're two levels of visualization improvements:

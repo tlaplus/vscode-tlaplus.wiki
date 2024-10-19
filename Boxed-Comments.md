@@ -1,3 +1,7 @@
+this page was moved to https://docs.tlapl.us/using:vscode:boxed_comments
+
+---------
+
 It's a common practice to use boxed comments in TLA<sup>+</sup> specifications:
 
 ```

@@ -1,3 +1,7 @@
+This page was moved to https://docs.tlapl.us/using:vscode:visualizing_states
+
+-----
+
 TLC model checker can dump generated states to a file in [DOT notation](https://www.graphviz.org/doc/info/lang.html). Such .dot files can be visualized as graphs right in VS Code with the help of additional extensions. Here're the most popular of them:
 - [Graphviz Interactive Preview](https://marketplace.visualstudio.com/items?itemName=tintinweb.graphviz-interactive-preview),
 - [Graphviz Preview](https://marketplace.visualstudio.com/items?itemName=EFanZh.graphviz-preview),

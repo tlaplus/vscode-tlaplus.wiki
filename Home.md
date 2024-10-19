@@ -1,3 +1,4 @@
+This wiki was moved to the [official TLA<sup>+</sup> wiki.](https://docs.tlapl.us/using:vscode:start) While the content is still available, you will find the most up to date documents on https://docs.tlapl.us/ .
 # TLA<sup>+</sup> for Visual Studio Code
 
 [TLA<sup>+</sup> for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=alygin.vscode-tlaplus) is an extension that adds support for the TLA<sup>+</sup> formal specification language and PlusCal algorithm language to [VS Code](https://code.visualstudio.com/), one of the most popular code editors.
